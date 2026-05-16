@@ -7,7 +7,7 @@ import java.util.List;
 
 public interface ModeloRepository extends JpaRepository<Modelo, Long> {
 
-    // Magia: só pelo NOME do método, o Spring cria a busca SQL automaticamente
+    // Só pelo NOME do método, o Spring cria a busca SQL automaticamente
     // "findByMarcaId" = busque modelos onde marca.id = X
     List<Modelo> findByMarcaId(Long marcaId);
 }

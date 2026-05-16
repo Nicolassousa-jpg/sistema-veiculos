@@ -11,8 +11,8 @@ import java.util.List;
 
 public interface VeiculoRepository extends JpaRepository<Veiculo, Long> {
 
-    // Aqui escrevemos uma busca PERSONALIZADA com filtros opcionais.
-    // Se o filtro for NULL, ele ignora aquele filtro.
+    // Busca PERSONALIZADA com filtros opcionais.
+    // Se o filtro for NULL, ele ignora o filtro.
     @Query("""
         SELECT v FROM Veiculo v
         WHERE (:marcaId IS NULL OR v.modelo.marca.id = :marcaId)
